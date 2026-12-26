@@ -1,0 +1,12 @@
+{"question": "According to MedlinePlus, what should I know about Smoking (Overview)?", "gold_id": "smoking-overview", "answerable": true, "keyword": "effects"}
+{"question": "According to MedlinePlus, what should I know about Cholesterol (Overview)?", "gold_id": "cholesterol-overview", "answerable": true, "keyword": "cholesterol"}
+{"question": "According to MedlinePlus, what should I know about Asthma (Overview)?", "gold_id": "asthma-overview", "answerable": true, "keyword": "asthma"}
+{"question": "According to MedlinePlus, what should I know about How to Prevent Heart Disease (Overview)?", "gold_id": "how-to-prevent-heart-disease-overview", "answerable": true, "keyword": "Heart"}
+{"question": "According to MedlinePlus, what should I know about Nutrition (Overview)?", "gold_id": "nutrition-overview", "answerable": true, "keyword": "nutrition"}
+{"question": "According to MedlinePlus, what should I know about Depression (Overview)?", "gold_id": "depression-overview", "answerable": true, "keyword": "depression"}
+{"question": "According to MedlinePlus, what should I know about Arthritis (Overview)?", "gold_id": "arthritis-overview", "answerable": true, "keyword": "arthritis"}
+{"question": "According to MedlinePlus, what should I know about Diabetes Type 1 (Overview)?", "gold_id": "diabetes-type-1-overview", "answerable": true, "keyword": "diabetes"}
+{"question": "What is the capital of Australia?", "gold_id": null, "answerable": false, "keyword": null}
+{"question": "How do I change a car tire?", "gold_id": null, "answerable": false, "keyword": null}
+{"question": "What year was the telephone invented?", "gold_id": null, "answerable": false, "keyword": null}
+{"question": "How do I file a US tax return?", "gold_id": null, "answerable": false, "keyword": null}
