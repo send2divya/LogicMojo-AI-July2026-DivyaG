@@ -1,0 +1,6 @@
+{"span": "intake", "request_id": "r", "error": null, "ms": 10299.2, "calls": 1, "tokens": 490}
+{"span": "research", "request_id": "r", "error": null, "ms": 11754.9, "calls": 1, "tokens": 3465}
+{"span": "request", "request_id": "r", "error": null, "status": "refused", "ms": 22065.2, "calls": 2, "tokens": 3955}
+{"span": "intake", "request_id": "r", "error": null, "ms": 9722.8, "calls": 1, "tokens": 336}
+{"span": "research", "request_id": "r", "error": null, "ms": 5906.5, "calls": 1, "tokens": 3390}
+{"span": "request", "request_id": "r", "error": null, "status": "refused", "ms": 15636.5, "calls": 2, "tokens": 3726}
