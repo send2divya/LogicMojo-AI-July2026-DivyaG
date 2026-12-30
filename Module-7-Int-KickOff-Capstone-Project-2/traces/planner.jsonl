@@ -4,3 +4,9 @@
 {"span": "intake", "request_id": "r", "error": null, "ms": 9722.8, "calls": 1, "tokens": 336}
 {"span": "research", "request_id": "r", "error": null, "ms": 5906.5, "calls": 1, "tokens": 3390}
 {"span": "request", "request_id": "r", "error": null, "status": "refused", "ms": 15636.5, "calls": 2, "tokens": 3726}
+{"span": "intake", "request_id": "r", "error": null, "ms": 25691.5, "calls": 1, "tokens": 497}
+{"span": "research", "request_id": "r", "error": null, "ms": 16322.8, "calls": 1, "tokens": 3465}
+{"span": "request", "request_id": "r", "error": null, "status": "refused", "ms": 42037.3, "calls": 2, "tokens": 3962}
+{"span": "intake", "request_id": "r", "error": null, "ms": 8920.0, "calls": 1, "tokens": 489}
+{"span": "research", "request_id": "r", "error": null, "ms": 5287.6, "calls": 1, "tokens": 3465}
+{"span": "request", "request_id": "r", "error": null, "status": "refused", "ms": 14213.6, "calls": 2, "tokens": 3954}
