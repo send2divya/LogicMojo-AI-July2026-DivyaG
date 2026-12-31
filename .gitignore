@@ -6,3 +6,7 @@ __pycache__/
 .nenv
 
 .nenv
+
+.env
+.venv/
+venv/
