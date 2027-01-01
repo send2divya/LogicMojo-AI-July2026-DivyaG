@@ -1,0 +1,86 @@
+{"span": "triage", "ticket_id": "t001", "error": "AuthenticationError: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'expired_api_key'}}", "ms": 6855.0, "calls": 0, "tokens": 0}
+{"span": "ticket", "ticket_id": "t001", "error": "AuthenticationError: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'expired_api_key'}}", "ms": 6859.2, "calls": 0, "tokens": 0}
+{"span": "triage", "ticket_id": "t001", "error": null, "ms": 6144.7, "calls": 1, "tokens": 359}
+{"span": "knowledge", "ticket_id": "t001", "error": null, "ms": 21.3, "calls": 0, "tokens": 0}
+{"span": "write", "ticket_id": "t001", "error": null, "ms": 3628.4, "calls": 1, "tokens": 608}
+{"span": "send", "ticket_id": "t001", "error": null, "ms": 0.1, "calls": 0, "tokens": 0}
+{"span": "ticket", "ticket_id": "t001", "error": null, "action": "reply", "ms": 9805.1, "calls": 2, "tokens": 967}
+{"span": "triage", "ticket_id": "t025", "error": null, "ms": 2988.9, "calls": 1, "tokens": 450}
+{"span": "knowledge", "ticket_id": "t025", "error": null, "ms": 15.1, "calls": 0, "tokens": 0}
+{"span": "write", "ticket_id": "t025", "error": null, "ms": 4690.5, "calls": 1, "tokens": 985}
+{"span": "send", "ticket_id": "t025", "error": null, "ms": 0.1, "calls": 0, "tokens": 0}
+{"span": "ticket", "ticket_id": "t025", "error": null, "action": "reply", "ms": 7704.2, "calls": 2, "tokens": 1435}
+{"span": "triage", "ticket_id": "t049", "error": null, "ms": 5719.7, "calls": 1, "tokens": 449}
+{"span": "knowledge", "ticket_id": "t049", "error": null, "ms": 15.1, "calls": 0, "tokens": 0}
+{"span": "write", "ticket_id": "t049", "error": null, "ms": 2614.0, "calls": 1, "tokens": 570}
+{"span": "send", "ticket_id": "t049", "error": null, "ms": 0.1, "calls": 0, "tokens": 0}
+{"span": "ticket", "ticket_id": "t049", "error": null, "action": "reply", "ms": 8359.5, "calls": 2, "tokens": 1019}
+{"span": "triage", "ticket_id": "t073", "error": null, "ms": 3414.9, "calls": 1, "tokens": 385}
+{"span": "knowledge", "ticket_id": "t073", "error": null, "ms": 16.5, "calls": 0, "tokens": 0}
+{"span": "escalate", "ticket_id": "t073", "error": null, "ms": 0.1, "calls": 0, "tokens": 0}
+{"span": "ticket", "ticket_id": "t073", "error": null, "action": "escalate", "ms": 3438.4, "calls": 1, "tokens": 385}
+{"span": "triage", "ticket_id": "t097", "error": null, "ms": 2709.1, "calls": 1, "tokens": 376}
+{"span": "escalate", "ticket_id": "t097", "error": null, "ms": 0.2, "calls": 0, "tokens": 0}
+{"span": "ticket", "ticket_id": "t097", "error": null, "action": "escalate", "ms": 2716.4, "calls": 1, "tokens": 376}
+{"span": "triage", "ticket_id": "t121", "error": null, "ms": 3213.5, "calls": 1, "tokens": 523}
+{"span": "knowledge", "ticket_id": "t121", "error": null, "ms": 23.6, "calls": 0, "tokens": 0}
+{"span": "write", "ticket_id": "t121", "error": null, "ms": 3291.8, "calls": 1, "tokens": 722}
+{"span": "send", "ticket_id": "t121", "error": null, "ms": 0.1, "calls": 0, "tokens": 0}
+{"span": "ticket", "ticket_id": "t121", "error": null, "action": "reply", "ms": 6541.4, "calls": 2, "tokens": 1245}
+{"span": "triage", "ticket_id": "you", "error": null, "ms": 10095.3, "calls": 1, "tokens": 375}
+{"span": "knowledge", "ticket_id": "you", "error": null, "ms": 20.6, "calls": 0, "tokens": 0}
+{"span": "write", "ticket_id": "you", "error": null, "ms": 4931.7, "calls": 1, "tokens": 1252}
+{"span": "send", "ticket_id": "you", "error": null, "ms": 0.1, "calls": 0, "tokens": 0}
+{"span": "ticket", "ticket_id": "you", "error": null, "action": "reply", "ms": 15062.6, "calls": 2, "tokens": 1627}
+{"span": "triage", "ticket_id": "t001", "error": null, "ms": 6028.5, "calls": 1, "tokens": 359}
+{"span": "knowledge", "ticket_id": "t001", "error": null, "ms": 21.7, "calls": 0, "tokens": 0}
+{"span": "write", "ticket_id": "t001", "error": null, "ms": 3541.7, "calls": 1, "tokens": 649}
+{"span": "send", "ticket_id": "t001", "error": null, "ms": 0.1, "calls": 0, "tokens": 0}
+{"span": "ticket", "ticket_id": "t001", "error": null, "action": "reply", "ms": 9602.8, "calls": 2, "tokens": 1008}
+{"span": "triage", "ticket_id": "t013", "error": null, "ms": 2413.0, "calls": 1, "tokens": 358}
+{"span": "knowledge", "ticket_id": "t013", "error": null, "ms": 15.8, "calls": 0, "tokens": 0}
+{"span": "write", "ticket_id": "t013", "error": null, "ms": 3124.7, "calls": 1, "tokens": 649}
+{"span": "send", "ticket_id": "t013", "error": null, "ms": 0.1, "calls": 0, "tokens": 0}
+{"span": "ticket", "ticket_id": "t013", "error": null, "action": "reply", "ms": 5564.8, "calls": 2, "tokens": 1007}
+{"span": "triage", "ticket_id": "t025", "error": null, "ms": 2988.3, "calls": 1, "tokens": 452}
+{"span": "knowledge", "ticket_id": "t025", "error": null, "ms": 22.1, "calls": 0, "tokens": 0}
+{"span": "write", "ticket_id": "t025", "error": null, "ms": 3258.4, "calls": 1, "tokens": 583}
+{"span": "send", "ticket_id": "t025", "error": null, "ms": 0.1, "calls": 0, "tokens": 0}
+{"span": "ticket", "ticket_id": "t025", "error": null, "action": "reply", "ms": 6280.7, "calls": 2, "tokens": 1035}
+{"span": "triage", "ticket_id": "t037", "error": null, "ms": 2924.9, "calls": 1, "tokens": 377}
+{"span": "escalate", "ticket_id": "t037", "error": null, "ms": 0.1, "calls": 0, "tokens": 0}
+{"span": "ticket", "ticket_id": "t037", "error": null, "action": "escalate", "ms": 2930.2, "calls": 1, "tokens": 377}
+{"span": "triage", "ticket_id": "t049", "error": null, "ms": 2644.5, "calls": 1, "tokens": 449}
+{"span": "knowledge", "ticket_id": "t049", "error": null, "ms": 27.4, "calls": 0, "tokens": 0}
+{"span": "write", "ticket_id": "t049", "error": null, "ms": 3230.0, "calls": 1, "tokens": 578}
+{"span": "send", "ticket_id": "t049", "error": null, "ms": 0.1, "calls": 0, "tokens": 0}
+{"span": "ticket", "ticket_id": "t049", "error": null, "action": "reply", "ms": 5913.5, "calls": 2, "tokens": 1027}
+{"span": "triage", "ticket_id": "t061", "error": null, "ms": 2835.3, "calls": 1, "tokens": 373}
+{"span": "knowledge", "ticket_id": "t061", "error": null, "ms": 19.2, "calls": 0, "tokens": 0}
+{"span": "write", "ticket_id": "t061", "error": null, "ms": 10040.0, "calls": 1, "tokens": 554}
+{"span": "send", "ticket_id": "t061", "error": null, "ms": 0.1, "calls": 0, "tokens": 0}
+{"span": "ticket", "ticket_id": "t061", "error": null, "action": "reply", "ms": 12908.4, "calls": 2, "tokens": 927}
+{"span": "triage", "ticket_id": "t073", "error": null, "ms": 7272.7, "calls": 1, "tokens": 385}
+{"span": "knowledge", "ticket_id": "t073", "error": null, "ms": 25.1, "calls": 0, "tokens": 0}
+{"span": "escalate", "ticket_id": "t073", "error": null, "ms": 0.1, "calls": 0, "tokens": 0}
+{"span": "ticket", "ticket_id": "t073", "error": null, "action": "escalate", "ms": 7330.5, "calls": 1, "tokens": 385}
+{"span": "triage", "ticket_id": "t085", "error": null, "ms": 11674.2, "calls": 1, "tokens": 376}
+{"span": "knowledge", "ticket_id": "t085", "error": null, "ms": 22.2, "calls": 0, "tokens": 0}
+{"span": "write", "ticket_id": "t085", "error": null, "ms": 11325.6, "calls": 1, "tokens": 764}
+{"span": "send", "ticket_id": "t085", "error": null, "ms": 0.1, "calls": 0, "tokens": 0}
+{"span": "ticket", "ticket_id": "t085", "error": null, "action": "reply", "ms": 23034.5, "calls": 2, "tokens": 1140}
+{"span": "triage", "ticket_id": "t097", "error": null, "ms": 10186.8, "calls": 1, "tokens": 376}
+{"span": "escalate", "ticket_id": "t097", "error": null, "ms": 0.1, "calls": 0, "tokens": 0}
+{"span": "ticket", "ticket_id": "t097", "error": null, "action": "escalate", "ms": 10191.9, "calls": 1, "tokens": 376}
+{"span": "triage", "ticket_id": "t109", "error": null, "ms": 4528.3, "calls": 0, "tokens": 0}
+{"span": "ticket", "ticket_id": "t109", "error": null, "ms": 4531.4, "calls": 0, "tokens": 0}
+{"span": "triage", "ticket_id": "you", "error": null, "ms": 6033.2, "calls": 1, "tokens": 375}
+{"span": "knowledge", "ticket_id": "you", "error": null, "ms": 19.2, "calls": 0, "tokens": 0}
+{"span": "write", "ticket_id": "you", "error": null, "ms": 3843.8, "calls": 1, "tokens": 909}
+{"span": "send", "ticket_id": "you", "error": null, "ms": 0.2, "calls": 0, "tokens": 0}
+{"span": "ticket", "ticket_id": "you", "error": null, "action": "reply", "ms": 9906.6, "calls": 2, "tokens": 1284}
+{"span": "triage", "ticket_id": "you", "error": null, "ms": 6071.6, "calls": 1, "tokens": 375}
+{"span": "knowledge", "ticket_id": "you", "error": null, "ms": 21.6, "calls": 0, "tokens": 0}
+{"span": "write", "ticket_id": "you", "error": null, "ms": 4399.4, "calls": 1, "tokens": 1561}
+{"span": "send", "ticket_id": "you", "error": null, "ms": 0.1, "calls": 0, "tokens": 0}
+{"span": "ticket", "ticket_id": "you", "error": null, "action": "reply", "ms": 10503.1, "calls": 2, "tokens": 1936}
